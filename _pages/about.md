@@ -8,18 +8,24 @@ redirect_from:
   - /about.html
 ---
 
-I am currently a Senior Systems Software Engineer on the [RAPIDS](https://rapids.ai/) team at NVIDIA.  Most of my work is focused on the development of parallel algorithms for distributed IO and ETL (especially for systems with multiple GPUs). I contribute heavily to both [Dask-Dataframe](https://docs.dask.org/en/latest/dataframe.html) and Dask-CuDF, where I have been responsible for many improvements to the IO, shuffling, and join APIs. I also personally implemented the Multi-GPU NVTabular POC introduced at [GTC 2020](https://www.youtube.com/watch?v=zWe02O2po1U), and am now spearheading the ongoing development of parallel feature-engineering operations for recommender-system applications.
+I am currently a Principal Systems Software Engineer on the [RAPIDS](https://rapids.ai/)/ADI team at NVIDIA, where I work on distributed and GPU-accelerated data processing. Over the past two years, I have spent most of my time working on the [Polars GPU engine](https://docs.nvidia.com/cudf/latest/cudf_polars/) and its [RapidsMPF](https://docs.nvidia.com/rapidsmpf/) backend.
 
-Most of my recent software contributions can be found in the following libraries:
+In our PDSW 2026 paper, [Dynamic Planning for Scalable Data Movement in Accelerated Query Engines](https://doi.ieeecomputersociety.org/10.1109/SCW72768.2026.00296), we describe how GPU Polars uses RapidsMPF to choose data movement strategies at runtime for joins and aggregations.
+
+## Earlier Work at NVIDIA
+
+My earlier work at NVIDIA focused on parallel algorithms for distributed I/O and ETL on multi-GPU systems. I contributed improvements to I/O, shuffle, and join APIs in [Dask DataFrame](https://docs.dask.org/en/latest/dataframe.html) and Dask-cuDF. I also built the multi-GPU NVTabular prototype introduced at [GTC 2020](https://www.youtube.com/watch?v=zWe02O2po1U) and led development of parallel feature engineering operations for recommender systems.
+
+Projects I've contributed to include:
 
 - **Dask**: A flexible parallel-computing library for Python ([repo](https://github.com/dask/dask))
-- **CuDF & Dask-CuDF**: A Pandas-like API for GPU-accelerated DataFrames ([repo](https://github.com/rapidsai/cudf))
+- **cuDF & Dask-cuDF**: A pandas-like API for GPU-accelerated DataFrames ([repo](https://github.com/rapidsai/cudf))
 - **NVTabular**: A feature engineering and preprocessing library for tabular data ([repo](https://github.com/NVIDIA/NVTabular), [blog](https://medium.com/rapids-ai/nvtabular-all-in-on-dask-6241b4e9ca19))
 - **PyNVML**: A Python interface to GPU management and monitoring utilities ([repo](https://github.com/gpuopenanalytics/pynvml))
 - **NVDashboard**: A JupyterLab extension for displaying GPU dashboards ([repo](https://github.com/rapidsai/jupyterlab-nvdashboard), [blog](https://medium.com/rapids-ai/gpu-dashboards-in-jupyter-lab-757b17aae1d5))
 
 
-**Previous (Research) Experience**
+## Previous Research Experience
 
 Before joining NVIDIA, I worked in the ALCF Data Science group at Argonne National Laboratory (January 2018 - April 2019). My research was focused on the development of parallel I/O algorithms, and software, for extreme-scale computing.  Some notable projects include:
 
